@@ -1,0 +1,8 @@
+# Python compilation cache
+__pycache__/
+
+# Virtual Environment
+venv/
+
+# Local Vector Database (automatically rebuilt on next start)
+database/vector_db/

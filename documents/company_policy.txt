@@ -1,0 +1,47 @@
+ABC Technologies
+Company Policy Document
+============================================================
+
+1. Company Overview
+
+ABC Technologies is a Software-as-a-Service (SaaS) company that provides cloud-based business management software for organizations of all sizes. Our mission is to deliver secure, reliable, and scalable software solutions while maintaining excellent customer service and data security.
+
+============================================================
+
+2. Refund Policy
+
+Customers requesting a refund must submit their request through the Billing Support portal or contact the billing department. Every refund request is reviewed manually before approval. Refunds are only issued for eligible subscriptions according to company policy.
+
+Approved refunds are processed within five to seven business days using the original payment method. Refund requests made after the eligible refund period may not be approved.
+
+============================================================
+
+3. Subscription Cancellation
+
+Customers may request subscription cancellation at any time through the customer portal or by contacting Billing Support. Cancellation requests require human approval before processing. Once approved, the subscription remains active until the end of the current billing cycle unless otherwise specified.
+
+============================================================
+
+4. Account Closure
+
+Permanent account closure requests require identity verification to protect customer information. Once an account is permanently closed, all associated customer data, settings, and files are permanently deleted and cannot be recovered.
+
+============================================================
+
+5. Customer Privacy
+
+ABC Technologies values customer privacy and follows industry-standard security practices. Customer information is encrypted during storage and transmission. Personal information is never shared with third parties without customer consent unless required by law.
+
+============================================================
+
+6. Acceptable Use Policy
+
+Customers must use the software responsibly. Activities including unauthorized access, malicious attacks, distribution of malware, or misuse of company services are strictly prohibited. Violation of these policies may result in account suspension or permanent termination.
+
+============================================================
+
+7. Support Policy
+
+Customer Support is available Monday through Friday from 9:00 AM to 6:00 PM IST. Critical technical issues are prioritized and assigned to Technical Support immediately. Refund requests, compensation requests, subscription cancellation, account closure, and management escalations always require manual human approval before a final response is sent.
+
+============================================================

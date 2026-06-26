@@ -1,0 +1,61 @@
+ABC Technologies - Frequently Asked Questions (FAQ)
+
+**Q1. What is ABC Technologies?**
+ABC Technologies is a cloud-based Software-as-a-Service (SaaS) platform that helps businesses manage operations, customer data, projects, and workflows.
+
+**Q2. Which subscription plans are available?**
+We offer Basic, Professional, and Enterprise subscription plans to suit different business requirements.
+
+**Q3. Is there a free trial available?**
+Yes. New customers receive a 14-day free trial of the Professional Plan.
+
+**Q4. How do I reset my password?**
+Click the "Forgot Password" option on the login page and follow the instructions sent to your registered email.
+
+**Q5. How do I change my registered email address?**
+Go to Profile Settings and update your email after identity verification.
+
+**Q6. How do I download my invoice?**
+Navigate to **Billing → Invoices** and select the invoice you wish to download.
+
+**Q7. Which payment methods are supported?**
+We accept Credit Cards, Debit Cards, UPI, Net Banking, and approved corporate payment methods.
+
+**Q8. Can I upgrade my subscription?**
+Yes. You can upgrade your subscription at any time from your account settings.
+
+**Q9. Can I downgrade my subscription?**
+Yes. Downgrades take effect from the next billing cycle.
+
+**Q10. How long does a refund take?**
+Approved refunds are processed within 5 to 7 business days.
+
+**Q11. Does every refund request get approved automatically?**
+No. Every refund request requires manual review and approval by the Billing team.
+
+**Q12. My application crashes while uploading a file. What should I do?**
+Restart the application, verify your internet connection, ensure the file size is within the supported limit, and update the application if necessary.
+
+**Q13. What is the maximum file upload size?**
+The maximum supported upload size is **100 MB**.
+
+**Q14. Which file formats are supported?**
+Supported formats include PDF, DOCX, XLSX, CSV, PNG, and JPG.
+
+**Q15. How do I contact Technical Support?**
+You can raise a support ticket through the customer portal or contact the Technical Support team during business hours.
+
+**Q16. Can I cancel my subscription?**
+Yes. Subscription cancellation requests are reviewed and approved manually before processing.
+
+**Q17. Can I permanently close my account?**
+Yes. Account closure requests require identity verification and human approval.
+
+**Q18. Is my data secure?**
+Yes. Customer information is encrypted during storage and transmission using industry-standard security practices.
+
+**Q19. What are your customer support hours?**
+Customer Support is available Monday to Friday, 9:00 AM to 6:00 PM IST.
+
+**Q20. How can I contact Sales for Enterprise pricing?**
+Contact the Sales team through the customer portal or submit an Enterprise quotation request for customized pricing and onboarding assistance.

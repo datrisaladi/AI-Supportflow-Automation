@@ -1,0 +1,72 @@
+ABC Technologies - Technical Manual
+
+1. Introduction
+
+This technical manual provides troubleshooting steps and configuration guidance for customers using ABC Technologies' cloud-based business management software. Customers are encouraged to follow these steps before contacting Technical Support.
+
+2. System Requirements
+
+* Windows 10 or later
+* macOS 11 or later
+* Ubuntu 20.04 or later
+* Minimum 8 GB RAM
+* Stable internet connection
+* Latest version of Google Chrome, Microsoft Edge, Mozilla Firefox, or Safari
+
+3. Installation
+
+Download the latest installer from the official ABC Technologies website. Run the installer and follow the installation wizard. After installation, launch the application and sign in using your registered email address and password.
+
+4. Login Issues
+
+If you are unable to log in:
+
+* Verify that your email address and password are correct.
+* Check that Caps Lock is disabled.
+* Use the "Forgot Password" option if you cannot remember your password.
+* Ensure your internet connection is stable.
+* If your account has been locked after multiple failed login attempts, contact Account Support.
+
+5. Password Reset
+
+Customers can reset their password using the "Forgot Password" option available on the login page. A password reset link will be sent to the registered email address. The link expires after 30 minutes for security purposes.
+
+6. Application Crash
+
+If the application crashes unexpectedly:
+
+* Close and restart the application.
+* Install the latest software updates.
+* Verify that your operating system meets the minimum system requirements.
+* Restart your computer.
+* If the problem continues, contact Technical Support with screenshots and error details.
+
+7. File Upload Issues
+
+If file uploads fail:
+
+* Ensure the file size does not exceed 100 MB.
+* Supported file formats include PDF, DOCX, XLSX, PNG, JPG, and CSV.
+* Verify that your internet connection is stable.
+* Refresh the application and try again.
+* If the upload still fails, contact Technical Support.
+
+8. Performance Issues
+
+Slow application performance may be caused by poor internet connectivity, outdated browsers, or insufficient system resources. Close unnecessary applications and refresh the browser before contacting support.
+
+9. Browser Compatibility
+
+ABC Technologies supports the latest versions of Google Chrome, Microsoft Edge, Mozilla Firefox, and Safari. Using unsupported or outdated browsers may cause unexpected behavior.
+
+10. Contacting Technical Support
+
+If troubleshooting steps do not resolve the issue, contact Technical Support through the customer portal. Include the following information:
+
+* Registered email address
+* Device and operating system
+* Browser version
+* Screenshots of the error
+* Steps to reproduce the issue
+
+Providing complete information helps Technical Support resolve issues more quickly.
