@@ -223,4 +223,4 @@ No license has been chosen yet.
 
 - GitHub: [@datrisaladi](https://github.com/datrisaladi)
 - Portfolio: [datri.dev](https://datri.dev)
-- LinkedIn: [datri-saranya-saladi](https://www.linkedin.com/in/datri-saranya-saladi/)
+- LinkedIn: [datri](https://www.linkedin.com/in/datri/)
